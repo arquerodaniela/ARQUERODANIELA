@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunar New Year 2025</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Noto+Serif+SC:wght@300;500&display=swap');
+        
+        body {
+            background: linear-gradient(to right, #381610, #e6a10d);
+            font-family: 'Noto Serif SC', serif; 
+            color: #f7f309;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-family: 'Cinzel', serif; 
+            color: #ff4800;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        p {
+            font-size: 1.5rem;
+            max-width: 80%;
+            animation: slideIn 2s ease-in-out;
+        }
+
+        .info {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            max-width: 80%;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            color: #fff;
+            background-color: #e60012; 
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #c8000d; 
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); }
+            to { text-shadow: 0 0 20px rgba(255, 255, 255, 1); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lunar New Year 2025</h1>
+        <p>The Lunar New Year, celebrated on January 29, marks the beginning of a new year on the traditional lunar calendar, bringing joy and prosperity.</p>
+        <p class="info">Lunar New Year the Year of Wood Snake is a holiday that celebrates the start of spring and the new year on the lunisolar calendar. It's also known as the Spring Festival or Chinese New Year. It's the most important holiday in China and is celebrated by many other East Asian countries.</p>
+        <a href="2025.html" class="back-button">Back to Calendar</a>
+    </div>
+</body>
+</html>
+

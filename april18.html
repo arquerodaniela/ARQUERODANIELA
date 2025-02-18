@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Friday 2025</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&family=Poppins:wght@300;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap'); 
+        
+        body {
+            background: linear-gradient(to right, #000000, #9E9E9E); 
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-family: 'Playfair Display', serif; 
+            animation: glow 1.5s infinite alternate;
+            color: #D32F2F; 
+        }
+
+        p {
+            font-size: 1.5rem;
+            max-width: 80%;
+            animation: slideIn 2s ease-in-out;
+        }
+
+        .info {
+            font-size: 1.3rem;
+            margin-top: 20px;
+            max-width: 80%;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            color: white;
+            background-color: #616161; 
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #757575; 
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); }
+            to { text-shadow: 0 0 20px rgba(255, 255, 255, 1); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Good Friday</h1>
+        <p>Good Friday, observed on April 18, is a day of solemn reflection on the crucifixion and death of Jesus Christ.</p>
+        <p class="info">This day commemorates the ultimate sacrifice of Jesus for the salvation of humanity. It is a time for deep reflection, prayer, and repentance.</p>
+        <a href="2025.html" class="back-button">Back to Calendar</a>
+    </div>
+</body>
+</html>

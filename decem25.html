@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas 2025</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;700&display=swap');
+        
+        body {
+            background: linear-gradient(to right, #006400, #ff0000);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-family: 'Great Vibes', cursive;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        p {
+            font-size: 1.5rem;
+            max-width: 80%;
+            animation: slideIn 2s ease-in-out;
+        }
+
+        .message {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        .info {
+            font-size: 1.3rem;
+            margin-top: 20px;
+            max-width: 80%;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            color: white;
+            background-color: #008000;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #006400;
+        }
+
+        .christmas-tree {
+            position: absolute;
+            bottom: 10px;
+            z-index: -1;
+            width: 250px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); }
+            to { text-shadow: 0 0 20px rgba(255, 255, 255, 1); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Christmas</h1>
+        <p>Christmas is a time of joy, love, and giving. May this season bring happiness and peace to you and your loved ones.</p>
+        <p class="message">"Christmas is not a time nor a season, but a state of mind." - Calvin Coolidge</p>
+        <p class="info">Christmas is celebrated annually on December 25 to honor the birth of Jesus Christ. It is a time for families and friends to come together, exchange gifts, and share festive meals. Many cultures also celebrate with decorations such as Christmas trees, lights, and nativity scenes. The holiday embodies themes of love, kindness, and generosity.</p>
+        <a href="2025.html" class="back-button">Back to Calendar</a>
+    </div>
+
+    <canvas id="snowflakes" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;"></canvas>
+
+    <script>
+        const canvas = document.getElementById('snowflakes');
+        const ctx = canvas.getContext('2d');
+        
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const snowflakes = [];
+
+        class Snowflake {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.size = Math.random() * 4 + 1; 
+                this.speed = Math.random() * 1 + 0.5; 
+                this.wind = Math.random() * 0.5 - 0.25;
+            }
+
+            update() {
+                this.y += this.speed;
+                this.x += this.wind;
+
+                if (this.y > canvas.height) {
+                    this.y = -this.size;
+                    this.x = Math.random() * canvas.width;
+                }
+
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = 'white';
+                ctx.fill();
+            }
+        }
+
+        for (let i = 0; i < 200; i++) {
+            snowflakes.push(new Snowflake(Math.random() * canvas.width, Math.random() * canvas.height));
+        }
+
+        function animateSnowflakes() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height); 
+            snowflakes.forEach(snowflake => snowflake.update()); 
+            requestAnimationFrame(animateSnowflakes); 
+        }
+
+        animateSnowflakes(); 
+    </script>
+</body>
+</html>
+

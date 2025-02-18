@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonifacio Day 2025</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Arvo&display=swap');
+        
+        body {
+            background: linear-gradient(to right, #D32F2F, #FF6F00);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .card {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+            max-width: 800px;
+            width: 100%;
+            animation: slideIn 2s ease-in-out;
+            text-align: center; 
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-family: 'Bebas Neue', sans-serif;
+            animation: glow 1.5s infinite alternate;
+            color: #FFEB3B;
+        }
+
+        p {
+            font-size: 1.5rem;
+            font-family: 'Arvo', serif;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .info {
+            font-size: 1.4rem;
+            font-family: 'Arvo', serif;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            color: white;
+            background-color: #D32F2F;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #C2185B;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); }
+            to { text-shadow: 0 0 20px rgba(255, 255, 255, 1); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Bonifacio Day</h1>
+            <p>Bonifacio Day is celebrated every November 30 to honor the birth of Andrés Bonifacio, a Filipino revolutionary leader known as the "Father of the Philippine Revolution."</p>
+            <p class="info">Bonifacio was a key figure in the fight against Spanish colonial rule, leading the Katipunan movement. His courage, patriotism, and sacrifice symbolize the Filipino struggle for independence.</p>
+            <a href="2025.html" class="back-button">Back to Calendar</a>
+        </div>
+    </div>
+</body>
+</html>
